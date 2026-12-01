@@ -1,0 +1,16 @@
+name: PawRefreshLab
+options:
+  deploymentTarget:
+    iOS: "17.0"
+targets:
+  PawRefreshLab:
+    type: application
+    platform: iOS
+    sources: [Sources]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: local.pawrefresh.lab
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_CFBundleDisplayName: Paw Refresh
+        INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait

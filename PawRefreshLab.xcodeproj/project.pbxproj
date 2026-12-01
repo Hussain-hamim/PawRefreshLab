@@ -1,0 +1,337 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0A87F2CF5A04259D6B1DDEDC /* ramen.png in Resources */ = {isa = PBXBuildFile; fileRef = 3D600EE36AE158F559FC3564 /* ramen.png */; };
+		17785E9D903B479A77C435DF /* avatar.png in Resources */ = {isa = PBXBuildFile; fileRef = 794B467DBAD416FC4DCB9D18 /* avatar.png */; };
+		1BAAC6F50A9C0E23330F6FE8 /* ClothTug.metal in Sources */ = {isa = PBXBuildFile; fileRef = 8A4807F6B6C6F90326A1E74E /* ClothTug.metal */; };
+		1E7D496E76D5856F36FA82B5 /* DishDetail.swift in Sources */ = {isa = PBXBuildFile; fileRef = 35DD21AA0D2EF1DDC7A2F774 /* DishDetail.swift */; };
+		3F7D96007CEFFCCAA9A70D2F /* PawView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8FB5435442B2A8C3EB3AE266 /* PawView.swift */; };
+		820CE6AD8574333E27CE791E /* roll.png in Resources */ = {isa = PBXBuildFile; fileRef = 240A88508DBA1694CE37D61A /* roll.png */; };
+		A91FC7C201C9BE8A6BF02391 /* PawRefreshLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = A433E04F50D1CCB22145847B /* PawRefreshLab.swift */; };
+		DD48199C438B7E606FB0B899 /* HandMaterial.metal in Sources */ = {isa = PBXBuildFile; fileRef = E950C017ADFF6F523D863B39 /* HandMaterial.metal */; };
+		F2003AF00181D06F68555D8C /* sushiTray.png in Resources */ = {isa = PBXBuildFile; fileRef = 1D4C7AF458F62DFDF5CCD6A9 /* sushiTray.png */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		1D4C7AF458F62DFDF5CCD6A9 /* sushiTray.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = sushiTray.png; sourceTree = "<group>"; };
+		240A88508DBA1694CE37D61A /* roll.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = roll.png; sourceTree = "<group>"; };
+		35DD21AA0D2EF1DDC7A2F774 /* DishDetail.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DishDetail.swift; sourceTree = "<group>"; };
+		3D600EE36AE158F559FC3564 /* ramen.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ramen.png; sourceTree = "<group>"; };
+		4C1E9B14A2506ECF62AA46CE /* PawRefreshLab.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = PawRefreshLab.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		794B467DBAD416FC4DCB9D18 /* avatar.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = avatar.png; sourceTree = "<group>"; };
+		8A4807F6B6C6F90326A1E74E /* ClothTug.metal */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.metal; path = ClothTug.metal; sourceTree = "<group>"; };
+		8FB5435442B2A8C3EB3AE266 /* PawView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PawView.swift; sourceTree = "<group>"; };
+		A433E04F50D1CCB22145847B /* PawRefreshLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PawRefreshLab.swift; sourceTree = "<group>"; };
+		E950C017ADFF6F523D863B39 /* HandMaterial.metal */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.metal; path = HandMaterial.metal; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		07A34F7A3EF1E4E0999AD2F5 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				4C1E9B14A2506ECF62AA46CE /* PawRefreshLab.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		2F99950993A7C9240C3EB6BD /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				8A4807F6B6C6F90326A1E74E /* ClothTug.metal */,
+				35DD21AA0D2EF1DDC7A2F774 /* DishDetail.swift */,
+				E950C017ADFF6F523D863B39 /* HandMaterial.metal */,
+				A433E04F50D1CCB22145847B /* PawRefreshLab.swift */,
+				8FB5435442B2A8C3EB3AE266 /* PawView.swift */,
+				CA1352741374B6CB8DF7D03C /* MenuArt */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		5599D248C8717A378655ED85 = {
+			isa = PBXGroup;
+			children = (
+				2F99950993A7C9240C3EB6BD /* Sources */,
+				07A34F7A3EF1E4E0999AD2F5 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		CA1352741374B6CB8DF7D03C /* MenuArt */ = {
+			isa = PBXGroup;
+			children = (
+				794B467DBAD416FC4DCB9D18 /* avatar.png */,
+				3D600EE36AE158F559FC3564 /* ramen.png */,
+				240A88508DBA1694CE37D61A /* roll.png */,
+				1D4C7AF458F62DFDF5CCD6A9 /* sushiTray.png */,
+			);
+			path = MenuArt;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		68C56F9627180E067BD4BA32 /* PawRefreshLab */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 30711600D06EA793081CA770 /* Build configuration list for PBXNativeTarget "PawRefreshLab" */;
+			buildPhases = (
+				9D9C78EC27E2B0204FAD5B2C /* Sources */,
+				86C0BB01B56243C8D36D8AD8 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PawRefreshLab;
+			packageProductDependencies = (
+			);
+			productName = PawRefreshLab;
+			productReference = 4C1E9B14A2506ECF62AA46CE /* PawRefreshLab.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		5F60D6CD984BF0C3F21DED1D /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = 113D97BE3CFCD308CB088B4D /* Build configuration list for PBXProject "PawRefreshLab" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 5599D248C8717A378655ED85;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 07A34F7A3EF1E4E0999AD2F5 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				68C56F9627180E067BD4BA32 /* PawRefreshLab */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		86C0BB01B56243C8D36D8AD8 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				17785E9D903B479A77C435DF /* avatar.png in Resources */,
+				0A87F2CF5A04259D6B1DDEDC /* ramen.png in Resources */,
+				820CE6AD8574333E27CE791E /* roll.png in Resources */,
+				F2003AF00181D06F68555D8C /* sushiTray.png in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		9D9C78EC27E2B0204FAD5B2C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1BAAC6F50A9C0E23330F6FE8 /* ClothTug.metal in Sources */,
+				1E7D496E76D5856F36FA82B5 /* DishDetail.swift in Sources */,
+				DD48199C438B7E606FB0B899 /* HandMaterial.metal in Sources */,
+				A91FC7C201C9BE8A6BF02391 /* PawRefreshLab.swift in Sources */,
+				3F7D96007CEFFCCAA9A70D2F /* PawView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		7530B21702F693500D8B1401 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		92898F5EA45A59B716689CA9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Paw Refresh";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = local.pawrefresh.lab;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		D612AE08598F4B8C3E132FA4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Paw Refresh";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = local.pawrefresh.lab;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		FBB4E65CC0CC196F851462BF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		113D97BE3CFCD308CB088B4D /* Build configuration list for PBXProject "PawRefreshLab" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FBB4E65CC0CC196F851462BF /* Debug */,
+				7530B21702F693500D8B1401 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		30711600D06EA793081CA770 /* Build configuration list for PBXNativeTarget "PawRefreshLab" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				92898F5EA45A59B716689CA9 /* Debug */,
+				D612AE08598F4B8C3E132FA4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 5F60D6CD984BF0C3F21DED1D /* Project object */;
+}
